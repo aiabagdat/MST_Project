@@ -1,0 +1,106 @@
+[
+    {
+        "graph_id": 1,
+        "prim": {
+            "mst_edges": [
+                [
+                    "A",
+                    "C",
+                    3
+                ],
+                [
+                    "C",
+                    "B",
+                    2
+                ],
+                [
+                    "B",
+                    "D",
+                    5
+                ],
+                [
+                    "D",
+                    "E",
+                    6
+                ]
+            ],
+            "total_cost": 16,
+            "operations_count": 8,
+            "execution_time_ms": 0.012159347534179688
+        },
+        "kruskal": {
+            "mst_edges": [
+                [
+                    "B",
+                    "C",
+                    2
+                ],
+                [
+                    "A",
+                    "C",
+                    3
+                ],
+                [
+                    "B",
+                    "D",
+                    5
+                ],
+                [
+                    "D",
+                    "E",
+                    6
+                ]
+            ],
+            "total_cost": 16,
+            "operations_count": 14,
+            "execution_time_ms": 0.1862049102783203
+        }
+    },
+    {
+        "graph_id": 2,
+        "prim": {
+            "mst_edges": [
+                [
+                    "A",
+                    "B",
+                    1
+                ],
+                [
+                    "B",
+                    "C",
+                    2
+                ],
+                [
+                    "C",
+                    "D",
+                    3
+                ]
+            ],
+            "total_cost": 6,
+            "operations_count": 6,
+            "execution_time_ms": 0.00476837158203125
+        },
+        "kruskal": {
+            "mst_edges": [
+                [
+                    "A",
+                    "B",
+                    1
+                ],
+                [
+                    "B",
+                    "C",
+                    2
+                ],
+                [
+                    "C",
+                    "D",
+                    3
+                ]
+            ],
+            "total_cost": 6,
+            "operations_count": 10,
+            "execution_time_ms": 0.013113021850585938
+        }
+    }
+]
